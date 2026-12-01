@@ -60,6 +60,27 @@ const $$ = (s, p = document) => [...p.querySelectorAll(s)];
 const root = document.documentElement;
 root.classList.add('js');
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/*Hero section animation*/
+const heroName = document.querySelector('.hero-name');
+
+if (heroName && !reduced) {
+  heroName.animate(
+    [
+      { opacity: 0, transform: 'translateY(30px) scale(0.96)' },
+      { opacity: 1, transform: 'translateY(0) scale(1)' }
+    ],
+    {
+      duration: 800,
+      easing: 'cubic-bezier(.2, .8, .2, 1)',
+      fill: 'both'
+    }
+  );
+}
+
+
+
+
 const esc = t => String(t).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 
 /* 1. THEME */
@@ -130,8 +151,6 @@ $('#project-grid').innerHTML = CONFIG.projects.map((p, i) => `
 const c = CONFIG.contact;
 $('#contact-info').innerHTML = [['✉', 'Email', c.email, 'mailto:' + c.email], ['📍', 'Location', c.location], ['⌥', 'GitHub', c.github.replace('https://', ''), c.github], ['in', 'LinkedIn', c.linkedin.replace('https://', ''), c.linkedin]]
   .map(([i, l, v, h]) => `<${h ? `a href="${h}"` : 'div'} class="spot"><span class="ico">${i}</span><span><small>${l}</small>${esc(v)}</span></${h ? 'a' : 'div'}>`).join('');
-
-
 
 const typed = $('#typed'); let ri = 0, ci = 0, del = false;
 (function type() {
