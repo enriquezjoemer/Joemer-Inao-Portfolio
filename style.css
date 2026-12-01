@@ -44,7 +44,8 @@ code{font-size:.8em;background:var(--bg);padding:.1em .4em;border-radius:6px}
 .header{position:fixed;inset:0 0 auto;z-index:20;background:cslor-mix(in srgb,var(--bg) 78%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid transparent;transition:border-color .3s}
 .header.scrolled{border-color:var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-family:"Sora";font-weight:800;font-size:1.3rem}.logo span{color:var(--accent)}
+.logo{font-family:"Inter";font-weight:800;font-size:1.3rem}
+.logo span{color:var(--accent)}
 .nav-links{display:flex;gap:.4rem}
 .nav-links a{position:relative;display:block;padding:.35rem .9rem;border-radius:999px;color:var(--muted);font-weight:500;transition:color .2s,background .2s}
 .nav-links a:hover{color:var(--text)}
