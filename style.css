@@ -63,44 +63,20 @@ code{font-size:.8em;background:var(--bg);padding:.1em .4em;border-radius:6px}
 .pulse{width:9px;height:9px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 0 var(--accent2);animation:ping 2s infinite}
 @keyframes ping{70%{box-shadow:0 0 0 10px transparent}}
 @keyframes up{from{opacity:0;transform:translateY(24px)}}
-.hero h1 {
-    font-size: clamp(2.5rem, 6vw, 5rem);
-    font-weight: 800;
-    line-height: 1.1;
-    letter-spacing: -.04em;
-    margin: 1.2rem 0 .3rem;
-    background: linear-gradient(100deg,
-                var(--text) 35%,
-                var(--accent) 65%,
-                var(--accent2)
-                );
-    -webkit-background-clip: text;
-    background-clip: text;
 
-    color: var(--text);
-    -webkit-text-fill-color: var(--text);
-
+.hero-name {
+  font-family: -apple-system, BlinkMacSystemFont, "Arial Black", sans-serif;
+  font-size: clamp(4rem, 12vw, 7rem);
+  font-weight: 900;
+  font-stretch: condensed;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: #111;
 }
 
-.split .ch{
-    display: inline-block;
-    opacity: 0;
-    transform: translateY(60%) rotate(6deg);
-    animation: revealName .7s cubic-bezier(.2,.8,.2,1) both;
-    animation-delay: calc(var(--i) *55ms + 150ms);
+[data-theme="dark"] .hero-name {
+  color: #fff;
 }
-@keyframes revealName {
-    from {
-        opacity: 0;
-        transform: translateY(60%) rotate(6deg);
-    }
-    to {
-        opacity:1;
-        transform: translateY(0) rotate(0deg);
-    }
-}
-
-
 
 .hero-role{font-family:"Sora";font-size:clamp(1.3rem,4vw,2rem);font-weight:600;color:var(--accent);min-height:1.6em;animation:up .8s .5s both}
 .caret{display:inline-block;width:3px;height:1em;margin-left:4px;background:var(--accent);vertical-align:text-bottom;animation:blink 1s steps(1) infinite}
