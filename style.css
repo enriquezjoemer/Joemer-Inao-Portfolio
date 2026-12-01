@@ -65,7 +65,7 @@ code{font-size:.8em;background:var(--bg);padding:.1em .4em;border-radius:6px}
 @keyframes up{from{opacity:0;transform:translateY(24px)}}
 
 .hero-name {
-  font-family: -apple-system, BlinkMacSystemFont, "Arial Black", "Manrope", "San Francisco", sans-serif;
+  font-family:  "Inter", sans-serif;
   font-size: clamp(4rem, 12vw, 7rem);
   font-weight: 900;
   font-stretch: condensed;
